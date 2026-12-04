@@ -1,10 +1,6 @@
 # SalesReport
 This is demo project with artifical data. Report shows sales information for Company X.
 
-
-## Data model
-
-
 ## Project overview
 
 This project was completed as part of my data analytics course. The aim of the project is to analyse sales data for Company X, identify sales patterns and provide insights that support business decision-making.
@@ -54,25 +50,20 @@ Power BI
 
 Data analysis, visualisation and reporting
 
-3. Data
+## 3. Data
 
 The project uses sales data for Company X.
 
-Data quality
+### Data quality
 
-The data preparation process focuses on:
+- The data preparation process focuses on:
+- Missing values
+- Duplicate records
+- Inconsistent data formats
+- Incorrect or invalid values
+- Data accuracy and completeness
 
-Missing values
-
-Duplicate records
-
-Inconsistent data formats
-
-Incorrect or invalid values
-
-Data accuracy and completeness
-
-Business glossary
+### Business glossary
 
 Term
 
@@ -98,9 +89,9 @@ Sales growth
 
 Percentage change in sales compared with a previous period
 
-Data lineage
+### Data lineage
 
-Source data → SQLite → Power BI → Sales report → Business insights
+Source data → Power BI → Sales report
 
 4. Analysis
 
